@@ -1,5 +1,7 @@
 # Tableau: Netflix Trends Dashboard
 
+![Netflix catalogue: the Tableau dashboard showing titles by country, rating, genre and year](images/banner.png)
+
 ![image](https://github.com/yashspatel/Netflix-Trends-Dashboard-in-Tableau/blob/main/Netflix%20Dashboard.png)
 
 This interactive dashboard explores fascinating trends within the vast Netflix catalogue, empowering viewers and analysts to delve deeper into the content library.
